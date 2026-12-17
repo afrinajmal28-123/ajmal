@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeSTORA</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" hidden>
+  <form class="card" data-f="login">
+    <div class="logo">🏡<b>NeSTORA</b><small>Smart Family Budget Management</small></div>
+    <label>User ID<input name="uid" required autocomplete="username"></label>
+    <label>Password<input name="pass" type="password" required autocomplete="current-password"></label>
+    <label>Your name (new accounts only)<input name="name"></label>
+    <button class="btn" value="login">Log in</button>
+    <button class="btn" value="register">Register</button>
+  </form>
+</div>
+
+<aside>
+  <div class="logo">🏡<b>NeSTORA</b><small>Smart Family Financial Tracking and AI Detective System</small></div>
+  <nav id="nav"></nav>
+  <p class="motto">Plan smart…<br>Live better…</p>
+</aside>
+<div id="shade" data-act="menu"></div>
+
+<main>
+  <header>
+    <button id="burger" data-act="menu" aria-label="Menu">☰</button>
+    <div><h1 id="title"></h1><p>Let’s manage your family finances wisely today!</p></div>
+    <nav class="top">
+      <a href="#dashboard">🏠 Home</a>
+      <a href="#reports">📊 Reports</a>
+      <a href="#help">❓ Help</a>
+      <button data-act="logout">🚪 Logout</button>
+    </nav>
+    <a href="#alerts" class="bell" aria-label="Alerts">🔔<i id="badge"></i></a>
+  </header>
+  <section id="view"></section>
+</main>
+<div id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
